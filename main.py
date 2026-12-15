@@ -1,7 +1,7 @@
 import os
 
 # Mathematically Guaranteed Traffic, revised after team review.
-ENTRY = 'I was not late leaving; I left at a time that mathematically guaranteed this exact traffic.'
+ENTRY = "I was not late leaving; I left at a time that mathematically guaranteed this exact traffic."
 
 
 def main():
