@@ -1,6 +1,6 @@
 import os
 
-# Mathematically Guaranteed Traffic, first draft after team review.
+# Mathematically Guaranteed Traffic, revised after team review.
 ENTRY = 'I was not late leaving; I left at a time that mathematically guaranteed this exact traffic.'
 
 
